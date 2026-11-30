@@ -18,7 +18,7 @@ The messages are displayed on the LCD and printed over serial. When the emergenc
 
 ## Hardware and software
 
-### Components identifiable from the sketch and supplied project photos
+### Components 
 
 - Arduino-compatible development board
 - Three flex sensors
@@ -32,7 +32,7 @@ The messages are displayed on the LCD and printed over serial. When the emergenc
 - Arduino C/C++
 - `LiquidCrystal_I2C` library
 
-## Pin configuration in the supplied sketch
+## Pin configuration 
 
 | Arduino pin | Function |
 |---|---|
@@ -85,9 +85,7 @@ Flex-Sensor-Hand-Gesture-Recognition/
 
 - The current sketch recognizes three programmed sensor-state combinations.
 - It uses fixed analog thresholds; it does not include automatic calibration.
-- The supplied sketch does not contain Bluetooth communication code, despite `Flex_BT_3` being the filename.
 - It does not implement a full sign-language vocabulary, continuous sentence translation, or text-to-speech output.
-- The uploaded photos document the physical prototype and LCD output; they are not evidence of a quantified accuracy test.
 
 ## Possible future improvements
 
